@@ -1,6 +1,6 @@
 # EN Translation Queue
 
-Generated: 2026-12-13T18:08:05.936419+00:00
+Generated: 2026-12-14T18:08:02.987448+00:00
 
 - New drafts: **0**
 - Needs review: **0**
