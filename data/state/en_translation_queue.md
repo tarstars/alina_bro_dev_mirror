@@ -1,13 +1,14 @@
 # EN Translation Queue
 
-Generated: 2026-12-16T18:06:44.891294+00:00
+Generated: 2026-12-17T18:05:59.935993+00:00
 
-- New drafts: **0**
+- New drafts: **2**
 - Needs review: **0**
 
 ## New Drafts
 
-- None
+- `403` · Post 403 · https://t.me/alina_yerevan_js/403
+- `665` · Всем Барев! Четверговое.❄️❄️❄️ · https://t.me/alina_yerevan_js/665
 
 ## Needs Review
 
