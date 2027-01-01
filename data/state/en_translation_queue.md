@@ -1,13 +1,14 @@
 # EN Translation Queue
 
-Generated: 2026-12-31T18:06:47.595402+00:00
+Generated: 2027-01-01T18:06:47.906859+00:00
 
-- New drafts: **0**
+- New drafts: **2**
 - Needs review: **0**
 
 ## New Drafts
 
-- None
+- `405` · Post 405 · https://t.me/alina_yerevan_js/405
+- `668` · С Новым годом! · https://t.me/alina_yerevan_js/668
 
 ## Needs Review
 
